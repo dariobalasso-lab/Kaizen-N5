@@ -1,0 +1,5 @@
+KAIZEN N5 — PROVA PWA
+
+Questa cartella è pronta per essere pubblicata su un hosting statico.
+Non basta aprire index.html da File o Dropbox: per installarla come app deve essere servita da un indirizzo HTTPS.
+Dopo la pubblicazione: Safari → Condividi → Aggiungi alla schermata Home → Apri come app web.
